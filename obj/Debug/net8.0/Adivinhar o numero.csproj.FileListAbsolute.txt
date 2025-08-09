@@ -1,0 +1,14 @@
+C:\Users\55fab\source\repos\Adivinhar o numero\Adivinhar o numero\bin\Debug\net8.0\Adivinhar o numero.exe
+C:\Users\55fab\source\repos\Adivinhar o numero\Adivinhar o numero\bin\Debug\net8.0\Adivinhar o numero.deps.json
+C:\Users\55fab\source\repos\Adivinhar o numero\Adivinhar o numero\bin\Debug\net8.0\Adivinhar o numero.runtimeconfig.json
+C:\Users\55fab\source\repos\Adivinhar o numero\Adivinhar o numero\bin\Debug\net8.0\Adivinhar o numero.dll
+C:\Users\55fab\source\repos\Adivinhar o numero\Adivinhar o numero\bin\Debug\net8.0\Adivinhar o numero.pdb
+C:\Users\55fab\source\repos\Adivinhar o numero\Adivinhar o numero\obj\Debug\net8.0\Adivinhar o numero.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\55fab\source\repos\Adivinhar o numero\Adivinhar o numero\obj\Debug\net8.0\Adivinhar o numero.AssemblyInfoInputs.cache
+C:\Users\55fab\source\repos\Adivinhar o numero\Adivinhar o numero\obj\Debug\net8.0\Adivinhar o numero.AssemblyInfo.cs
+C:\Users\55fab\source\repos\Adivinhar o numero\Adivinhar o numero\obj\Debug\net8.0\Adivinhar o numero.csproj.CoreCompileInputs.cache
+C:\Users\55fab\source\repos\Adivinhar o numero\Adivinhar o numero\obj\Debug\net8.0\Adivinhar o numero.dll
+C:\Users\55fab\source\repos\Adivinhar o numero\Adivinhar o numero\obj\Debug\net8.0\refint\Adivinhar o numero.dll
+C:\Users\55fab\source\repos\Adivinhar o numero\Adivinhar o numero\obj\Debug\net8.0\Adivinhar o numero.pdb
+C:\Users\55fab\source\repos\Adivinhar o numero\Adivinhar o numero\obj\Debug\net8.0\Adivinhar o numero.genruntimeconfig.cache
+C:\Users\55fab\source\repos\Adivinhar o numero\Adivinhar o numero\obj\Debug\net8.0\ref\Adivinhar o numero.dll
